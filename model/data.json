@@ -1,0 +1,412 @@
+[
+  {
+    "breed": "Alambadi",
+    "characteristics": "A medium-sized animal with an iron-grey coat and white patches around the eyes and muzzle. They have cylindrical, slate-colored horns that slope backward, spread sideways and upwards, ending in a pointed tip. Known for their draught potential, heat tolerance, and disease resistance.",
+    "origin": "India (Tamil Nadu & Karnataka)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 415,
+      "max": 425
+    },
+    "typical_diet": " Local grasses & grazing\n Agricultural by-products"
+  },
+  {
+    "breed": "Amritmahal",
+    "characteristics": "A draught cattle breed, grey in color, varying from white to almost black. They have long horns that emerge from the top of the poll, close together, in a backward and upward direction, ending in sharp black points. They have a long head that tapers towards the front.",
+    "origin": "India (Karnataka)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 550,
+      "max": 560
+    },
+    "typical_diet": " Native grasses & shrubs\n General grazing"
+  },
+  {
+    "breed": "Ayrshire",
+    "characteristics": "A medium-sized dairy cattle breed, weighing over 1200 pounds at maturity. They are strong, rugged cattle that adapt to all management systems. They are known for their excellent functional type, efficient forage conversion, and longevity.",
+    "origin": "Scotland",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 6800,
+      "max": 8740
+    },
+    "typical_diet": " High-quality forages (alfalfa, silage)\n High-energy concentrates & protein supplements"
+  },
+  {
+    "breed": "Banni",
+    "characteristics": "A buffalo breed from Gujarat, mainly black, but sometimes copper-colored. They have medium to large, heavy, curved horns. A visible characteristic is their horns, which are vertical and upward in direction, with inverted double/single coiling.",
+    "origin": "India (Gujarat)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 2425,
+      "max": 2915
+    },
+    "typical_diet": " Local saline grasses\n Grazing & supplements"
+  },
+  {
+    "breed": "Bargur",
+    "characteristics": "A medium-sized, compact cattle breed with a prominent hump. They have a gray or whitish-gray coat and long, thick horns that are upward and have a pointed tip. They have small ears and a thin tail.",
+    "origin": "India (Tamil Nadu)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 290,
+      "max": 340
+    },
+    "typical_diet": " Forest grazing\n Minimal supplements"
+  },
+  {
+    "breed": "Bhadawari",
+    "characteristics": "A buffalo breed from Uttar Pradesh and Madhya Pradesh. They have a medium-sized, wedge-shaped body. The body color is usually light or copper-toned. The horns are slightly curved, first growing downwards and then turning upwards.",
+    "origin": "India (Uttar Pradesh & Madhya Pradesh)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 875,
+      "max": 1165
+    },
+    "typical_diet": " Coarse fodder\n Crop residues (sugarcane tops, wheat straw)"
+  },
+  {
+    "breed": "Brown Swiss",
+    "characteristics": "A dairy cattle breed that is light brown in color with a creamy white muzzle and a dark nose. They have dark-blue eye pigmentation, which helps them resist extreme solar radiation. They are robust, long-lived, strong, and adaptable.",
+    "origin": "Switzerland",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 6310,
+      "max": 7770
+    },
+    "typical_diet": " Quality forages\n Balanced, nutrient-dense concentrates"
+  },
+  {
+    "breed": "Dangi",
+    "characteristics": "A cattle breed from Gujarat and Maharashtra. They have a distinct white coat with red or black spots distributed unevenly over the body. The horns are short and thick with lateral pointing tips. The forehead is slightly protruding.",
+    "origin": "India (Gujarat & Maharashtra)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 435,
+      "max": 485
+    },
+    "typical_diet": " Paddy straw\n General grazing in high-rainfall areas"
+  },
+  {
+    "breed": "Deoni",
+    "characteristics": "A cattle breed from Karnataka and Maharashtra. The body color is usually spotted black and white. This breed has three strains: complete white (balankya), complete white with a partial black face (wannera), and black and white spotted.",
+    "origin": "India (Karnataka & Maharashtra)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 775,
+      "max": 1165
+    },
+    "typical_diet": " Quality fodder\n Concentrate feed for milk production"
+  },
+  {
+    "breed": "Gir",
+    "characteristics": "A renowned dairy cattle breed from Gujarat. They have a dome-shaped, broad forehead and long, pendulous ears that are curved and resemble a curled leaf. The horns are curved, turning back at the tip. Coat color varies from red to spotted white.",
+    "origin": "India (Gujarat)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1455,
+      "max": 2135
+    },
+    "typical_diet": " Green & dry fodder\n Concentrate supplements"
+  },
+  {
+    "breed": "Guernsey",
+    "characteristics": "A medium-sized dairy cattle breed. The coat is red or fawn and may or may not be pied red-and-white or fawn-and-white. They produce rich and flavorful milk. They have a finely tuned temperament and are not nervous or irritable.",
+    "origin": "Channel Islands (Guernsey)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 5825,
+      "max": 6800
+    },
+    "typical_diet": " High-quality grass & forages"
+  },
+  {
+    "breed": "Hallikar",
+    "characteristics": "A draught cattle breed from Karnataka. They have a gray to dark gray coat with deep shadings on the forehead, neck, and hindquarters. They have a bulging forehead and horns that emerge close together from the top of the poll and are carried straight backward with a sharp tip.",
+    "origin": "India (Karnataka)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 485,
+      "max": 580
+    },
+    "typical_diet": " General grazing\n Energy supplements during work"
+  },
+  {
+    "breed": "Hariana",
+    "characteristics": "A dual-purpose (draught and dairy) cattle breed from Haryana, Uttar Pradesh, and Rajasthan. They have a white or light grey coat, which is darker in males. They have a long and narrow face, horizontal ears, a black muzzle, and small horns that point upwards.",
+    "origin": "India (Haryana, UP, Rajasthan)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 970,
+      "max": 1455
+    },
+    "typical_diet": " Forages & grazing\n Concentrate feed for milk production"
+  },
+  {
+    "breed": "Holstein_Friesian",
+    "characteristics": "A large dairy cattle breed with color patterns of black and white or red and white. A mature Holstein cow weighs about 1500 pounds and stands 58 inches tall at the shoulder. They are known for their outstanding milk production.",
+    "origin": "Netherlands",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 7770,
+      "max": 9710
+    },
+    "typical_diet": " Quality forages (silage, alfalfa)\n High-intake balanced concentrates"
+  },
+  {
+    "breed": "Jaffrabadi",
+    "characteristics": "A heavy buffalo breed from Gujarat. The body is long and deep. The color is usually black. The horns are heavy, inclined to droop on each side of the neck, and then turn up at the points, but are not as tightly curved as in Murrah buffaloes. The forehead is very prominent.",
+    "origin": "India (Gujarat)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1940,
+      "max": 2425
+    },
+    "typical_diet": " Large amounts of available green & dry fodder"
+  },
+  {
+    "breed": "Jersey",
+    "characteristics": "A small dairy cattle breed. The color is usually a shade of fawn or cream, but it can also be a very dark brown. They are known for their high-quality milk with a high butterfat content. They have a docile and inquisitive nature.",
+    "origin": "Channel Islands (Jersey)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 4850,
+      "max": 6800
+    },
+    "typical_diet": " High-quality forages\n Nutrient-dense concentrates"
+  },
+  {
+    "breed": "Kangayam",
+    "characteristics": "A draught cattle breed from Tamil Nadu. They are of medium size with a compact body and a prominent hump. They have a gray or whitish-gray coat. The horns are long and thick, with an upward orientation and a pointed tip.",
+    "origin": "India (Tamil Nadu)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 485,
+      "max": 580
+    },
+    "typical_diet": " Coarse fodder & sparse rations"
+  },
+  {
+    "breed": "Kankrej",
+    "characteristics": "A dual-purpose cattle breed from Gujarat and Rajasthan. They have a silver-grey to iron-grey or steel-black coat. They have lyre-shaped horns. They are known for their \"Sवाईचाल\" (Sawai Chal) gait.",
+    "origin": "India (Gujarat & Rajasthan)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1455,
+      "max": 1940
+    },
+    "typical_diet": " Average quality fodder & grazing\n Supplements for milk yield"
+  },
+  {
+    "breed": "Kasargod",
+    "characteristics": "A dwarf cattle breed from Kerala, known for its small size and adaptability to the local climate.",
+    "origin": "India (Kerala)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 195,
+      "max": 290
+    },
+    "typical_diet": " Local grazing & kitchen scraps"
+  },
+  {
+    "breed": "Kenkatha",
+    "characteristics": "A draught cattle breed from Uttar Pradesh and Madhya Pradesh. They have a gray and dark gray coat, which is darker in males. They have a medium-sized body, a small hump, medium-sized horns directed upward, and medium horizontal ears.",
+    "origin": "India (Uttar Pradesh & Madhya Pradesh)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 290,
+      "max": 485
+    },
+    "typical_diet": " Poor quality grazing\n Crop residues"
+  },
+  {
+    "breed": "Kherigarh",
+    "characteristics": "A draught cattle breed from Uttar Pradesh. They have a medium-sized body and a white coat with a gray shade on the face. They have medium horizontal ears, straight horns, and a long tail.",
+    "origin": "India (Uttar Pradesh)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 290,
+      "max": 485
+    },
+    "typical_diet": " Rice straw\n General grazing"
+  },
+  {
+    "breed": "Khillari",
+    "characteristics": "A draught cattle breed from Maharashtra and Karnataka. A typical Khillari animal is compact and tight-skinned, with clean-cut features. They are grayish-white in color. The horns are long and pointed and follow the backward curve of the forehead.",
+    "origin": "India (Maharashtra & Karnataka)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 230,
+      "max": 485
+    },
+    "typical_diet": " General grazing\n Work-season supplements"
+  },
+  {
+    "breed": "Krishna Valley",
+    "characteristics": "A large draught breed from Karnataka. The animal has a massive form with a deep, broad chest, but is loosely built. The color most sought after is gray-white with a darker shade on the forequarters and hindquarters in males.",
+    "origin": "India (Karnataka)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 875,
+      "max": 1165
+    },
+    "typical_diet": " Good quality fodder\n Energy supplements during work"
+  },
+  {
+    "breed": "Malnad Gidda",
+    "characteristics": "A dwarf cattle breed from the Malenadu region of Karnataka. They are small with a compact body frame and are around 90 centimeters tall. They have a small hump, and the udder is also small and bowl-shaped. They are reared under a low-input, low-output system.",
+    "origin": "India (Karnataka)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 290,
+      "max": 390
+    },
+    "typical_diet": " Natural forest grazing\n Minimal to no supplements"
+  },
+  {
+    "breed": "Mehsana",
+    "characteristics": "A buffalo breed from Gujarat. The body is mostly black, with a few animals being black-brown. The horns are sickle-shaped and curved. They are known for their good milk production.",
+    "origin": "India (Gujarat)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1745,
+      "max": 2425
+    },
+    "typical_diet": " Quality fodder & crop residues\n Concentrate feed"
+  },
+  {
+    "breed": "Murrah",
+    "characteristics": "A high-yield buffalo breed from Haryana and Punjab. The body is deep and massive with a short and light neck and head. The color is jet black, sometimes with white markings on the face or legs. The horns are short, tight, and spirally curved.",
+    "origin": "India (Haryana)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1745,
+      "max": 2425
+    },
+    "typical_diet": " Green fodder & legumes\n Balanced concentrate mixture"
+  },
+  {
+    "breed": "Nagori",
+    "characteristics": "A draught cattle breed from Rajasthan. Nagori cattle are fine, big, upstanding, active, and docile, with a white and gray color. They have long, deep, and powerful frames, with straight backs and well-developed quarters.",
+    "origin": "India (Rajasthan)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 390,
+      "max": 580
+    },
+    "typical_diet": " Sparse grazing on arid-zone vegetation"
+  },
+  {
+    "breed": "Nagpuri",
+    "characteristics": "A buffalo breed from Maharashtra. They have a black-grayish coat with white patches on the face, legs, and tail tips. They have long, flat horns that are carried back, reaching to the shoulders like a pair of swords.",
+    "origin": "India (Maharashtra)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 970,
+      "max": 1165
+    },
+    "typical_diet": " Paddy straw\n Grazing on marshy land"
+  },
+  {
+    "breed": "Nili Ravi",
+    "characteristics": "A buffalo breed from Punjab. They have a wedge shape, a massive frame, small curly horns, and wall eyes. They often have white markings on the forehead, face, muzzle, and legs, and a white switch of the tail.",
+    "origin": "India (Punjab)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1745,
+      "max": 2425
+    },
+    "typical_diet": " Green fodder\n Nutrient-rich concentrates"
+  },
+  {
+    "breed": "Nimari",
+    "characteristics": "A draught cattle breed from Madhya Pradesh. They have a red coat with large white splashes. They have large, thick horns that are oriented backward. They have a bulging forehead and small ears.",
+    "origin": "India (Madhya Pradesh)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 580,
+      "max": 775
+    },
+    "typical_diet": " Economical grazing on rough terrain"
+  },
+  {
+    "breed": "Ongole",
+    "characteristics": "A large draught cattle breed from Andhra Pradesh. They are known for their strength and hardiness. The color is typically white. The bulls have a well-developed hump. They are also used for milk production.",
+    "origin": "India (Andhra Pradesh)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 775,
+      "max": 1455
+    },
+    "typical_diet": " Good quality fodder\n Supplements for milk & draught"
+  },
+  {
+    "breed": "Pulikulam",
+    "characteristics": "A draught cattle breed from Tamil Nadu, known for its use in Jallikattu.",
+    "origin": "India (Tamil Nadu)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 290,
+      "max": 390
+    },
+    "typical_diet": " General grazing\n Minimal supplements"
+  },
+  {
+    "breed": "Rathi",
+    "characteristics": "A dual-purpose cattle breed from Rajasthan. They have a brown coat with white patches. They are known for their good milk-producing capacity in arid conditions.",
+    "origin": "India (Rajasthan)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1455,
+      "max": 2425
+    },
+    "typical_diet": " Local shrubs & grasses\n Concentrate feed for lactation"
+  },
+  {
+    "breed": "Red Dane",
+    "characteristics": "An old dairy cattle breed from Denmark. They are red in color with little variation. They adapt easily to various climates and have great heat tolerance.",
+    "origin": "Denmark",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 6800,
+      "max": 8250
+    },
+    "typical_diet": " High-plane, nutrient-dense forages & concentrates"
+  },
+  {
+    "breed": "Red Sindhi",
+    "characteristics": "A dairy cattle breed from Sindh, Pakistan. They are normally a deep, rich red, but this can vary from a yellowish-brown to a dark brown. The average height of a Red Sindhi cow is 116 cm with a body weight of 340 kg.",
+    "origin": "Pakistan (Sindh)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1750,
+      "max": 2525
+    },
+    "typical_diet": " Tropical forages\n Moderate concentrate supplements"
+  },
+  {
+    "breed": "Sahiwal",
+    "characteristics": "A high-yield dairy cattle breed, originally from the Sahiwal district of Punjab, Pakistan. They are reddish-dun in color and have a stocky build with a large hump. They are known for their high milk yield and heat tolerance.",
+    "origin": "Pakistan (Punjab)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1940,
+      "max": 2915
+    },
+    "typical_diet": " High-quality fodder\n Concentrate feed"
+  },
+  {
+    "breed": "Surti",
+    "characteristics": "A buffalo breed from Gujarat. The body color is black or brown. They have sickle-shaped horns that are moderately long and flat. They are known for their high-fat milk.",
+    "origin": "India (Gujarat)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1550,
+      "max": 1845
+    },
+    "typical_diet": " Crop residues (paddy straw, maize stalks)\n Moderate concentrates"
+  },
+  {
+    "breed": "Tharparkar",
+    "characteristics": "A dual-purpose cattle breed from the Tharparkar district of Sindh, Pakistan. They are white to light grey in color. They have a well-developed hump and long, pendulous ears. They are known for their hardiness, heat tolerance, and good milk production.",
+    "origin": "Pakistan (Sindh)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 1550,
+      "max": 2140
+    },
+    "typical_diet": " Desert vegetation & grazing\n Supplements for milk yield"
+  },
+  {
+    "breed": "Toda",
+    "characteristics": "A buffalo breed from the Nilgiri hills of Tamil Nadu. They have a stout and strong body with a bulging forehead. The coat is brownish-black and brown. They have very long, crescent- or semicircle-shaped horns.",
+    "origin": "India (Tamil Nadu)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 390,
+      "max": 485
+    },
+    "typical_diet": " High-altitude grasslands grazing"
+  },
+  {
+    "breed": "Umblachery",
+    "characteristics": "A draught cattle breed from Tamil Nadu. They are of medium size with a compact body. They have a gray coat with brown or dark brown shades on the body and lighter color on the ventral part. They have white markings on the face, limbs, and tail.",
+    "origin": "India (Tamil Nadu)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 435,
+      "max": 535
+    },
+    "typical_diet": " Paddy straw\n Grazing on wetlands"
+  },
+  {
+    "breed": "Vechur",
+    "characteristics": "A dwarf cattle breed from Kerala, known for being the smallest cattle breed in the world. They are known for their adaptability to the hot and humid climate of Kerala and require minimal food.",
+    "origin": "India (Kerala)",
+    "average_milk_yield_per_lactation_liters": {
+      "min": 485,
+      "max": 680
+    },
+    "typical_diet": " Kitchen scraps\n Sparse grazing"
+  }
+]
